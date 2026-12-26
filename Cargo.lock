@@ -253,9 +253,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
+name = "z64"
+version = "0.1.3"
+source = "git+https://github.com/LIghtJUNction/z64.git#3b3bb95ebcd4929b670fde39fba6686714390e66"
+
+[[package]]
 name = "zcall"
-version = "0.4.2"
-source = "git+https://github.com/LIghtJUNction/zcall.git#aaac54236f7ce0f4e1559c6e3b78d680d9dabf41"
+version = "0.4.4"
+source = "git+https://github.com/LIghtJUNction/zcall.git#2dd17687e21956614e103e8e1d9f773a8d9b573d"
 dependencies = [
  "zconv",
 ]
@@ -299,26 +304,27 @@ dependencies = [
 
 [[package]]
 name = "zconv"
-version = "0.4.1"
-source = "git+https://github.com/LIghtJUNction/zconv.git#f78b97b7065bbb7cf9ddfd0914d7f2296bbfe712"
+version = "0.5.0"
+source = "git+https://github.com/LIghtJUNction/zconv.git#16fbf9fd0fa255c632b5114f006008aa5df91af9"
 
 [[package]]
 name = "zgpui"
-version = "0.1.8"
-source = "git+https://github.com/LIghtJUNction/zgpui.git#eeb909e956ed0cff05e14525d4f29f5a78c553ec"
+version = "0.1.9"
+source = "git+https://github.com/LIghtJUNction/zgpui.git#42586d0ba4a3736434553fa5ce2ef5b15ae7ae76"
 
 [[package]]
 name = "zmcpio"
-version = "0.5.3"
-source = "git+https://github.com/LIghtJUNction/zmcpio.git#89a247ac274bcd96b760dd9e7dcb0d4d924a901e"
+version = "0.5.4"
+source = "git+https://github.com/LIghtJUNction/zmcpio.git#8f284db0b0c501b1b6c7d2bfe115b521c2a82464"
 dependencies = [
+ "z64",
  "zcall",
 ]
 
 [[package]]
 name = "zplugin"
-version = "0.3.1"
-source = "git+https://github.com/LIghtJUNction/zplugin.git#592a1be623b81a775026c470e6f0efe91fcf78f3"
+version = "0.3.2"
+source = "git+https://github.com/LIghtJUNction/zplugin.git#0292ecb451e25d3069d0c16476eb98e0542a3f04"
 dependencies = [
  "zplugin-macros",
  "zsys",
@@ -326,8 +332,8 @@ dependencies = [
 
 [[package]]
 name = "zplugin-macros"
-version = "0.3.1"
-source = "git+https://github.com/LIghtJUNction/zplugin.git#592a1be623b81a775026c470e6f0efe91fcf78f3"
+version = "0.3.2"
+source = "git+https://github.com/LIghtJUNction/zplugin.git#0292ecb451e25d3069d0c16476eb98e0542a3f04"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -336,5 +342,5 @@ dependencies = [
 
 [[package]]
 name = "zsys"
-version = "0.1.1"
-source = "git+https://github.com/LIghtJUNction/zsys.git#808fcfdb73584ca7ca122e20b76f0209f56ab0f7"
+version = "0.1.2"
+source = "git+https://github.com/LIghtJUNction/zsys.git#7448196148e5f6f3f34bcde4ab9047a154b47ec1"
